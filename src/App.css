@@ -544,3 +544,14 @@ body, html {
 
 
 
+
+@media (max-width: 600px) {
+  .title { font-size: 4rem; }
+  .subtitle { font-size: 1.8rem; }
+  .invitation-text { font-size: 1.2rem; }
+  .guest-name { font-size: 1.5rem; }
+  .content { padding-top: 200px; }
+  .dress-gifts-container { flex-direction: column; gap: 20px; }
+  .info-item p { font-size: 0.7rem; }
+}
+
