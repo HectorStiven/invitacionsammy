@@ -487,3 +487,60 @@ body, html {
 
 
 
+
+.invitation-for-section {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.invitation-for-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #5d4037;
+  margin-bottom: 10px;
+}
+
+
+.dress-gifts-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 0 10px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem;
+  color: #5d4037;
+  gap: 10px;
+}
+
+.icon-wrapper-small {
+  background: rgba(212, 175, 55, 0.15);
+  padding: 12px;
+  border-radius: 50%;
+  color: #b38728;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  transition: all 0.3s ease;
+}
+
+.info-item:hover .icon-wrapper-small {
+  background: rgba(212, 175, 55, 0.25);
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(184, 134, 11, 0.2);
+}
+
+
+
