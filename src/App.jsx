@@ -87,12 +87,11 @@ function App() {
         <img src={foto1} alt="Marco 1" className="bg-img" />
         <img src={foto2} alt="Marco 2" className="bg-img bg-img-2" />
         <img src={foto3} alt="Marco 3" className="bg-img bg-img-3" />
-        <img src={foto2} alt="Marco 4" className="bg-img bg-img-4" />
       </div>
 
       {/* Contenido: texto encima */}
       <div className="content">
-        <div style={{ marginTop: '50px' }}> {/* Contenedor para bajar todo */}
+        <div style={{ marginTop: '0px' }}> {/* Subido todo el contenido al quitar el margin-top */}
           <h1 className="title">Sammy Dakota</h1>
           <h2 className="subtitle">XV AÑOS</h2>
           <p className="invitation-text">
@@ -114,19 +113,19 @@ function App() {
           <div className="dress-gifts-container">
             <div className="info-item">
               <div className="icon-wrapper-small">
-                <Sparkles size={26} />
+                <Sparkles size={32} />
               </div>
               <p>Ellas:<br/>Vestido</p>
             </div>
             <div className="info-item">
               <div className="icon-wrapper-small">
-                <Shirt size={26} />
+                <Shirt size={32} />
               </div>
               <p>Ellos:<br/>Camisa, pantalón azul y zapatos cafés</p>
             </div>
             <div className="info-item">
               <div className="icon-wrapper-small">
-                <Mail size={26} />
+                <Mail size={32} />
               </div>
               <p>Lluvia<br/>de sobres</p>
             </div>
