@@ -1,12 +1,15 @@
 import React, { useState } from 'react';
 import './Envelope.css';
 
-const Envelope = ({ onOpen, guestName }) => {
+const Envelope = ({ onOpen, onMusicStart, guestName }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [isExtracted, setIsExtracted] = useState(false);
 
   const handleOpen = () => {
+    if (isOpen) return;
+
     setIsOpen(true);
+    onMusicStart();
     setTimeout(() => {
       setIsExtracted(true);
       setTimeout(() => {

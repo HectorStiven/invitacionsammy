@@ -48,6 +48,7 @@ export const invitados = [
 function App() {
   const [isOpened, setIsOpened] = useState(false);
   const [nombreInvitado, setNombreInvitado] = useState("");
+  const [musicStarted, setMusicStarted] = useState(false);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -67,14 +68,34 @@ function App() {
     }
   }, []);
 
+  const musicPlayer = musicStarted ? (
+    <div className="music-player">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/miAYBACc5dw?autoplay=1&playsinline=1"
+        title="Cancion de la invitacion"
+        allow="autoplay; encrypted-media; picture-in-picture; web-share"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allowFullScreen
+      />
+    </div>
+  ) : null;
+
   if (!isOpened) {
     return (
-      <Envelope onOpen={() => setIsOpened(true)} guestName={nombreInvitado} />
+      <>
+        <Envelope
+          onOpen={() => setIsOpened(true)}
+          onMusicStart={() => setMusicStarted(true)}
+          guestName={nombreInvitado}
+        />
+        {musicPlayer}
+      </>
     );
   }
 
   return (
-    <div className="app">
+    <>
+      <div className="app">
       {/* Fondo: imágenes en secuencia */}
       <div className="background">
         <img src={foto1} alt="Marco 1" className="bg-img" />
@@ -157,7 +178,9 @@ function App() {
           <p className="closing-message">¡Esperamos contar con tu presencia en este día tan especial!</p>
         </div>
       </div>
-    </div>
+      </div>
+      {musicPlayer}
+    </>
   )
 }
 
