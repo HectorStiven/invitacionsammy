@@ -581,12 +581,11 @@ body, html {
   }
   .date::before { display: none; } /* Quitamos la decoración duplicada */
   .time-text { font-size: 1rem; }
-
+}
   .dress-gifts-container { flex-direction: row; gap: 2px; margin: 5px auto; justify-content: center; }
   .info-item { gap: 1px; width: 30%; } /* Ajuste de ancho para que quepan bien */
   .info-item p { font-size: 0.4rem; margin: 0; line-height: 1.1; } /* Texto más pequeño y ajustado */
   .info-item svg { width: 16px; height: 16px; }
-  
   
   /* Reducción de botones de función */
   .function-link { width: 220px; padding: 5px 10px; gap: 10px; }
@@ -595,13 +594,9 @@ body, html {
   
   /* Reducción del mensaje final */
   .closing-message { font-size: 0.8rem; }
-
-  .date { padding: 2px 5px; font-size: 0.5rem; margin: 5px 0; border-radius: 10px; border-width: 1px; } /* Más pequeño */
-  .time-text { font-size: 0.7rem; }
-  .date-text::after { margin: 2px auto; width: 30px; } /* Decoración más pequeña */
   
   .instructions { margin-top: 5px; font-size: 0.6rem; }
   .instructions svg { width: 18px; height: 18px; }
   .content { padding-top: 60px; padding-bottom: 10px; }
-}
+
 
