@@ -546,15 +546,17 @@ body, html {
 
 
 @media (max-width: 600px) {
-  .title { font-size: 2.8rem; margin-bottom: 10px; }
-  .subtitle { font-size: 1.2rem; letter-spacing: 5px; }
-  .invitation-text { font-size: 1rem; margin: 20px 0; padding: 0 10px; }
-  .guest-name { font-size: 1.2rem; margin-bottom: 20px; }
-  .content { padding-top: 150px; }
-  .dress-gifts-container { flex-direction: column; gap: 10px; margin: 20px auto; }
-  .info-item { gap: 5px; }
-  .info-item p { font-size: 0.7rem; }
-  .date { padding: 15px 20px; font-size: 1.2rem; }
-  .time-text { font-size: 1.8rem; }
+  .title { font-size: 2.2rem; margin-bottom: 5px; }
+  .subtitle { font-size: 1rem; letter-spacing: 3px; }
+  .invitation-text { font-size: 0.9rem; margin: 10px 0; padding: 0 10px; line-height: 1.5; }
+  .guest-name { font-size: 1rem; margin-bottom: 10px; }
+  .content { padding-top: 100px; padding-bottom: 20px; }
+  .dress-gifts-container { flex-direction: column; gap: 5px; margin: 10px auto; }
+  .info-item { gap: 2px; }
+  .info-item p { font-size: 0.6rem; margin: 0; }
+  .info-item svg { width: 20px; height: 20px; }
+  .date { padding: 10px 15px; font-size: 1rem; margin: 20px 0; }
+  .time-text { font-size: 1.4rem; }
+  .instructions { margin-top: 10px; }
 }
 
