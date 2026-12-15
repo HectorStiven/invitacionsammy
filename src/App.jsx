@@ -87,50 +87,53 @@ function App() {
         <img src={foto1} alt="Marco 1" className="bg-img" />
         <img src={foto2} alt="Marco 2" className="bg-img bg-img-2" />
         <img src={foto3} alt="Marco 3" className="bg-img bg-img-3" />
+        <img src={foto2} alt="Marco 4" className="bg-img bg-img-4" />
       </div>
 
       {/* Contenido: texto encima */}
       <div className="content">
-        <h1 className="title">Sammy Dakota</h1>
-        <h2 className="subtitle">XV AÑOS</h2>
-        <p className="invitation-text">
-          Celebro mis XV años con la alegría de compartir este momento especial con quienes más quiero.
-          Te espero para hacer de esta noche, un recuerdo inolvidable.
-        </p>
+        <div style={{ marginTop: '50px' }}> {/* Contenedor para bajar todo */}
+          <h1 className="title">Sammy Dakota</h1>
+          <h2 className="subtitle">XV AÑOS</h2>
+          <p className="invitation-text">
+            Celebro mis XV años con la alegría de compartir este momento especial con quienes más quiero.
+            Te espero para hacer de esta noche, un recuerdo inolvidable.
+          </p>
 
-        <div className="invitation-for-section">
-          <p className="invitation-for-label">INVITACION PARA:</p>
-          <h2 className="guest-name" style={{ fontSize: '1.8rem', marginTop: '0' }}>{nombreInvitado || "Nuestro Invitado Especial"}</h2>
-        </div>
-
-        <div className="date">
-          <span className="date-text">09 de enero de 2027</span>
-          <span className="time-text">7:00 pm</span>
-        </div>
-
-
-        <div className="dress-gifts-container">
-          <div className="info-item">
-            <div className="icon-wrapper-small">
-              <Sparkles size={26} />
-            </div>
-            <p>Ellas: Vestido</p>
+          <div className="invitation-for-section">
+            <p className="invitation-for-label">INVITACION PARA:</p>
+            <h2 className="guest-name" style={{ fontSize: '1.8rem', marginTop: '0' }}>{nombreInvitado || "Nuestro Invitado Especial"}</h2>
           </div>
-          <div className="info-item">
-            <div className="icon-wrapper-small">
-              <Shirt size={26} />
-            </div>
-            <p>Ellos: Camisa, pantalón azul y zapatos cafés</p>
-          </div>
-          <div className="info-item">
-            <div className="icon-wrapper-small">
-              <Mail size={26} />
-            </div>
-            <p>Lluvia de sobres</p>
-          </div>
-        </div>
 
-        <Countdown />
+          <div className="date">
+            <span className="date-text">09 de enero de 2027</span>
+            <span className="time-text">7:00 pm</span>
+          </div>
+
+
+          <div className="dress-gifts-container">
+            <div className="info-item">
+              <div className="icon-wrapper-small">
+                <Sparkles size={26} />
+              </div>
+              <p>Ellas: Vestido</p>
+            </div>
+            <div className="info-item">
+              <div className="icon-wrapper-small">
+                <Shirt size={26} />
+              </div>
+              <p>Ellos: Camisa, pantalón azul y zapatos cafés</p>
+            </div>
+            <div className="info-item">
+              <div className="icon-wrapper-small">
+                <Mail size={26} />
+              </div>
+              <p>Lluvia de sobres</p>
+            </div>
+          </div>
+
+          <Countdown />
+        </div>
 
         <div className="instructions">
           <p>Descubre los detalles de mi celebración</p>
