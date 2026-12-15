@@ -4,7 +4,7 @@
   justify-content: center;
   align-items: center;
   background-color: #FAF9F6;
-  padding: 20px; /* Margen externo para que no toque los bordes del móvil */
+  padding: 20px; /* Outer margin keeps content away from the screen edges */
   box-sizing: border-box;
 }
 
@@ -44,7 +44,7 @@
   box-sizing: border-box;
 }
 
-/* Animación de pulso suave */
+/* Soft pulse animation */
 @keyframes pulse {
   0% { transform: scale(1); }
   50% { transform: scale(1.05); }
