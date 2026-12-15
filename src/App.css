@@ -83,7 +83,8 @@ body, html {
     #bf953f 100%
   );
   background-size: 200% auto;
-  animation: text-shimmer-gold 5s linear infinite;
+  /* Sin animación de brillo */
+  /* animation: text-shimmer-gold 5s linear infinite; */
   
   -webkit-background-clip: text;
   background-clip: text;
@@ -571,12 +572,14 @@ body, html {
     font-size: 0.8rem; 
     margin: 15px auto; 
     border-radius: 20px; 
-    border-width: 1px; 
+    border: 2px solid #d4af37; /* Marco dorado aplicado directamente al cuadro blanco */
+    background: rgba(255, 255, 255, 0.6); /* Fondo blanco semitransparente */
     width: fit-content; 
     display: flex;
     flex-direction: column;
     align-items: center;
   }
+  .date::before { display: none; } /* Quitamos la decoración duplicada */
   .time-text { font-size: 1rem; }
 
   .dress-gifts-container { flex-direction: row; gap: 5px; margin: 5px auto; justify-content: center; }
