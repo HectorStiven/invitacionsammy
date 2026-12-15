@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import './App.css'
+import fotoRetrato from './fotos/fotodelaniña-optimized.jpg'
 import foto1 from './fotos/Marco floral transparente rosa y dorado.png'
 import foto2 from './fotos/Marco dorado barroco simétrico.png'
 import foto3 from './fotos/Marco floral simétrico en oro y lirios rosas.png'
@@ -107,6 +108,9 @@ function App() {
       <div className="content">
         <div style={{ marginTop: '0px' }}> {/* Subido todo el contenido al quitar el margin-top */}
           <h1 className="title">Sammy Dakota</h1>
+          <div className="portrait-frame">
+            <img src={fotoRetrato} alt="Sammy Dakota" />
+          </div>
           <h2 className="subtitle">XV AÑOS</h2>
           <p className="invitation-text">
             Celebro mis XV años con la alegría de compartir este momento especial con quienes más quiero.
