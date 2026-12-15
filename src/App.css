@@ -73,8 +73,24 @@ body, html {
   margin: 0 0 20px 0;
   text-align: center;
   
-  /* Color sólido y nítido */
-  color: #d4af37;
+  /* Degradado vibrante en tonos oro puro, sin blancos */
+  background: linear-gradient(
+    90deg, 
+    #bf953f 0%, 
+    #ffd700 25%, 
+    #b8860b 50%, 
+    #ffd700 75%, 
+    #bf953f 100%
+  );
+  background-size: 200% auto;
+  animation: text-shimmer-gold 5s linear infinite;
+  
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  
+  /* Sombra elegante y profunda */
+  text-shadow: 0px 4px 8px rgba(0,0,0,0.3);
   
   cursor: default;
   transition: transform 0.5s ease;
