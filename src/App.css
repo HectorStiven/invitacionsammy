@@ -543,12 +543,11 @@ body, html {
 
 .dress-gifts-container {
   display: flex;
-  justify-content: space-between;
   justify-content: center;
-  gap: 8px;
+  gap: 4px;
   width: 100%;
-  max-width: 380px;
-  margin: 12px auto;
+  max-width: 300px;
+  margin: 40px auto 46px;
   padding: 0;
 }
 
@@ -561,6 +560,13 @@ body, html {
   font-size: 0.8rem;
   color: #5d4037;
   gap: 4px;
+  flex: 1;
+  max-width: 120px;
+}
+
+.info-item p {
+  margin: 0;
+  line-height: 1.2;
 }
 
 .icon-wrapper-small {
@@ -642,11 +648,17 @@ body, html {
   .date-text { font-size: 1rem; letter-spacing: 1px; }
   .date-year { font-size: 0.9rem; letter-spacing: 3px; }
   .time-text { font-size: 1rem; }
-}
-  .dress-gifts-container { flex-direction: row; gap: 8px; margin: 8px auto; justify-content: center; }
-  .info-item { gap: 2px; flex: 1; max-width: 120px; }
-  .info-item p { font-size: 0.4rem; margin: 0; line-height: 1.1; } /* Texto más pequeño y ajustado */
+
+  .dress-gifts-container {
+    flex-direction: row;
+    gap: 4px;
+    width: min(100%, 300px);
+    margin: 32px auto 40px;
+  }
+  .info-item { gap: 2px; }
+  .info-item p { font-size: 0.4rem; line-height: 1.1; }
   .info-item svg { width: 16px; height: 16px; }
+}
   
   /* Reducción de botones de función */
   .function-link { width: 220px; padding: 5px 10px; gap: 10px; }
