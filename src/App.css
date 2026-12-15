@@ -552,12 +552,11 @@ body, html {
 
 
 
-@media (max-width: 600px) {
-  .title { font-size: 1.8rem; margin-bottom: 2px; }
-  .subtitle { font-size: 0.8rem; letter-spacing: 2px; padding: 5px 0; }
-  .invitation-text { font-size: 0.75rem; margin: 5px 0; padding: 0 5px; line-height: 1.3; }
-  .guest-name { font-size: 0.9rem; margin-bottom: 5px; }
-  .content { padding-top: 60px; padding-bottom: 10px; }
+  /* Ajustes específicos de tamaño para móvil */
+  .title { font-size: 2.2rem; margin-bottom: 5px; } /* Agrandado un poco */
+  .subtitle { font-size: 0.7rem; letter-spacing: 1px; padding: 2px 0; }
+  .invitation-text { font-size: 0.6rem; margin: 5px 0; padding: 0 5px; line-height: 1.2; } /* Empequeñecido */
+  .guest-name { font-size: 0.8rem; margin-bottom: 5px; }
   
   /* Ajuste específico de la cuenta regresiva */
   .countdown { gap: 8px; margin: 15px 0; }
@@ -570,9 +569,11 @@ body, html {
   .info-item p { font-size: 0.5rem; margin: 0; }
   .info-item svg { width: 16px; height: 16px; }
   
-  .date { padding: 5px 10px; font-size: 0.8rem; margin: 10px 0; }
-  .time-text { font-size: 1rem; }
-  .instructions { margin-top: 5px; font-size: 0.7rem; }
-  .instructions svg { width: 20px; height: 20px; }
+  .date { padding: 4px 8px; font-size: 0.6rem; margin: 5px 0; border-radius: 15px; } /* Empequeñecido el cuadro de fecha */
+  .time-text { font-size: 0.8rem; }
+  
+  .instructions { margin-top: 5px; font-size: 0.6rem; }
+  .instructions svg { width: 18px; height: 18px; }
+  .content { padding-top: 60px; padding-bottom: 10px; }
 }
 
