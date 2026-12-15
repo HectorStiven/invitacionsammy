@@ -116,19 +116,19 @@ function App() {
               <div className="icon-wrapper-small">
                 <Sparkles size={26} />
               </div>
-              <p>Ellas: Vestido</p>
+              <p>Ellas:<br/>Vestido</p>
             </div>
             <div className="info-item">
               <div className="icon-wrapper-small">
                 <Shirt size={26} />
               </div>
-              <p>Ellos: Camisa, pantalón azul y zapatos cafés</p>
+              <p>Ellos:<br/>Camisa, pantalón azul y zapatos cafés</p>
             </div>
             <div className="info-item">
               <div className="icon-wrapper-small">
                 <Mail size={26} />
               </div>
-              <p>Lluvia de sobres</p>
+              <p>Lluvia<br/>de sobres</p>
             </div>
           </div>
 

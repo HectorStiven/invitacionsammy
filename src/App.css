@@ -582,9 +582,9 @@ body, html {
   .date::before { display: none; } /* Quitamos la decoración duplicada */
   .time-text { font-size: 1rem; }
 
-  .dress-gifts-container { flex-direction: row; gap: 5px; margin: 5px auto; justify-content: center; }
-  .info-item { gap: 1px; }
-  .info-item p { font-size: 0.5rem; margin: 0; }
+  .dress-gifts-container { flex-direction: row; gap: 2px; margin: 5px auto; justify-content: center; }
+  .info-item { gap: 1px; width: 30%; } /* Ajuste de ancho para que quepan bien */
+  .info-item p { font-size: 0.4rem; margin: 0; line-height: 1.1; } /* Texto más pequeño y ajustado */
   .info-item svg { width: 16px; height: 16px; }
   
   
