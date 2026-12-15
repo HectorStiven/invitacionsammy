@@ -123,7 +123,8 @@ function App() {
           </div>
 
           <div className="date">
-            <span className="date-text">09 de enero de 2027</span>
+            <span className="date-text">09 de enero</span>
+            <span className="date-year">2027</span>
             <span className="time-text">7:00 pm</span>
           </div>
 
@@ -174,7 +175,7 @@ function App() {
             <div className="icon-wrapper">
               <Gift size={30} />
             </div>
-            <p className="artistic-text">Regalos</p>
+            <p className="artistic-text">Lluvia de sobres</p>
           </a>
         </div>
 

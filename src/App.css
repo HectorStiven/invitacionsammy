@@ -177,12 +177,12 @@ body, html {
   font-size: 1.8rem;
   color: #4a352d;
   text-align: center;
-  margin: 50px auto; /* Centrado horizontal */
-  padding: 30px 50px;
+  margin: 35px auto;
+  padding: 24px 40px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 15px;
+  gap: 6px;
   
   /* Placa de lujo con efecto de profundidad */
   background: rgba(255, 255, 255, 0.4);
@@ -218,11 +218,20 @@ body, html {
 }
 
 .date-text {
-  letter-spacing: 4px;
-  text-transform: uppercase;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  letter-spacing: 3px;
   font-weight: 700;
   color: #5d4037;
   position: relative;
+}
+
+.date-year {
+  font-size: 1.35rem;
+  line-height: 1;
+  letter-spacing: 5px;
+  font-weight: 600;
+  color: #b8860b;
 }
 
 /* Decoración lineal elegante */
@@ -535,10 +544,12 @@ body, html {
 .dress-gifts-container {
   display: flex;
   justify-content: space-between;
+  justify-content: center;
+  gap: 8px;
   width: 100%;
-  max-width: 500px;
-  margin: 30px auto;
-  padding: 0 10px;
+  max-width: 380px;
+  margin: 12px auto;
+  padding: 0;
 }
 
 .info-item {
@@ -549,18 +560,18 @@ body, html {
   font-family: 'Montserrat', sans-serif;
   font-size: 0.8rem;
   color: #5d4037;
-  gap: 10px;
+  gap: 4px;
 }
 
 .icon-wrapper-small {
   background: rgba(212, 175, 55, 0.15);
-  padding: 12px;
+  padding: 8px;
   border-radius: 50%;
   color: #b38728;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 10px;
+  margin-bottom: 0;
   border: 1px solid rgba(212, 175, 55, 0.3);
   transition: all 0.3s ease;
 }
@@ -628,10 +639,12 @@ body, html {
     align-items: center;
   }
   .date::before { display: none; } /* Quitamos la decoración duplicada */
+  .date-text { font-size: 1rem; letter-spacing: 1px; }
+  .date-year { font-size: 0.9rem; letter-spacing: 3px; }
   .time-text { font-size: 1rem; }
 }
-  .dress-gifts-container { flex-direction: row; gap: 2px; margin: 5px auto; justify-content: center; }
-  .info-item { gap: 1px; width: 30%; } /* Ajuste de ancho para que quepan bien */
+  .dress-gifts-container { flex-direction: row; gap: 8px; margin: 8px auto; justify-content: center; }
+  .info-item { gap: 2px; flex: 1; max-width: 120px; }
   .info-item p { font-size: 0.4rem; margin: 0; line-height: 1.1; } /* Texto más pequeño y ajustado */
   .info-item svg { width: 16px; height: 16px; }
   
