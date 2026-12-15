@@ -4,6 +4,7 @@ import foto1 from './fotos/Marco floral transparente rosa y dorado.png'
 import foto2 from './fotos/Marco dorado barroco simétrico.png'
 import foto3 from './fotos/Marco floral simétrico en oro y lirios rosas.png'
 import Countdown from './Countdown';
+import Envelope from './Envelope';
 import { MousePointer2, MapPin, MessageCircle, Gift, Shirt, Mail, Sparkles } from 'lucide-react';
 
 export const invitados = [
@@ -68,15 +69,7 @@ function App() {
 
   if (!isOpened) {
     return (
-      <div className="entrance-screen">
-        <h1 className="entrance-title">Sammy Dakota</h1>
-        <p className="entrance-subtitle">XV AÑOS</p>
-        <p className="welcome-text">Esta invitación es para:</p>
-        <h2 className="guest-name">{nombreInvitado || "Nuestro Invitado Especial"}</h2>
-        <button onClick={() => setIsOpened(true)} className="open-button">
-          Abrir Invitación
-        </button>
-      </div>
+      <Envelope onOpen={() => setIsOpened(true)} guestName={nombreInvitado} />
     );
   }
 
