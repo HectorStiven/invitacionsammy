@@ -553,20 +553,31 @@ body, html {
 
 
 @media (max-width: 600px) {
-  /* Ajustes específicos de tamaño para móvil */
-  .title { font-size: 2.2rem; margin-bottom: 5px; } /* Agrandado un poco */
+  /* Ajustes finales de tamaño */
+  .title { font-size: 2.8rem; margin-top: 60px; margin-bottom: 10px; } 
   .subtitle { font-size: 0.7rem; letter-spacing: 1px; padding: 2px 0; }
   .invitation-text { font-size: 0.6rem; margin: 5px auto; padding: 0 10px; line-height: 1.2; max-width: 250px; }
   .guest-name { font-size: 0.8rem; margin-bottom: 5px; }
   
-  /* Ajuste específico de la cuenta regresiva */
-  .countdown { gap: 8px; margin: 15px 0; }
-  .countdown-item { width: 50px; height: 50px; }
-  .number { font-size: 1rem; }
-  .label { font-size: 0.4rem; letter-spacing: 1px; }
+  /* Ajuste de la cuenta regresiva más grande */
+  .countdown { gap: 12px; margin: 20px 0; }
+  .countdown-item { width: 65px; height: 65px; }
+  .number { font-size: 1.4rem; }
+  .label { font-size: 0.5rem; letter-spacing: 1px; }
   
-  .date { padding: 2px 5px; font-size: 0.5rem; margin: 5px auto; border-radius: 10px; border-width: 1px; width: 60%; } /* 'width' hace el cuadro más angosto */
-  .title { margin-top: 50px; } /* Baja el nombre */
+  /* Ajuste del cuadro de fecha centrado */
+  .date { 
+    padding: 8px 20px; 
+    font-size: 0.8rem; 
+    margin: 15px auto; 
+    border-radius: 20px; 
+    border-width: 1px; 
+    width: fit-content; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .time-text { font-size: 1rem; }
 
   .dress-gifts-container { flex-direction: row; gap: 5px; margin: 5px auto; justify-content: center; }
   .info-item { gap: 1px; }
